@@ -1,10 +1,12 @@
-# Vulan
+# Luan Salles | Portfólio
 
-Site comercial oficial da Vulan, empresa de criação de sites para pequenos e médios negócios.
+O projeto da Vercel publica o conteúdo estático de `portfolio/`. A página principal está em português e a versão em inglês fica em `/en/`.
 
-## Site publicado
+Para revisar a mesma pasta em PowerShell, execute `python -m http.server 4173 --bind 127.0.0.1 --directory portfolio` e abra http://127.0.0.1:4173/. Os testes do portfólio podem ser executados com `node --test tests/portfolio.test.mjs`.
 
-[portfolio-luan-one.vercel.app](https://portfolio-luan-one.vercel.app/)
+## Vulan (versão comercial preservada)
+
+As instruções abaixo descrevem a versão comercial em `app/` e `site/`.
 
 ## Objetivo
 
