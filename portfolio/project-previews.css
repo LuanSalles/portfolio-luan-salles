@@ -1,0 +1,21 @@
+.project-previews {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 1fr);
+  align-items: end;
+  gap: .65rem;
+  margin: 0;
+}
+
+.project-previews a {
+  display: grid;
+  gap: .4rem;
+  font-size: .875rem;
+}
+
+.project-previews img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #c7d1cb;
+  border-radius: 4px;
+}
