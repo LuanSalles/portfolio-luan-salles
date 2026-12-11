@@ -6,7 +6,7 @@ Para revisar a mesma pasta em PowerShell, execute `python -m http.server 4173 --
 
 ## Vulan (versão comercial preservada)
 
-O [repositório da Vulan](https://github.com/LuanSalles/vulan-site) mantém o [site comercial ativo](https://vulan-site.vercel.app/). As instruções abaixo descrevem o legado comercial preservado em `app/` e `site/`.
+O [repositório da Vulan](https://github.com/LuanSalles/vulan-site) mantém o [site comercial ativo](https://vulan-site.pages.dev/). As instruções abaixo descrevem o legado comercial preservado em `app/` e `site/`.
 
 ## Objetivo
 
