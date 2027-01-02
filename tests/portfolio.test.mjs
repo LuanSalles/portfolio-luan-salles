@@ -11,6 +11,15 @@ for (const [page, language, other] of [["index.html", "pt-BR", "./en/"], ["en/in
     assert.ok(html.includes('<html lang="' + language + '">'));
     assert.ok(html.includes('<h1>Luan Salles</h1>'));
     assert.ok(html.includes('href="' + other + '"'));
+    assert.ok(html.includes('href="https://www.linkedin.com/in/luan-salles/"'));
+    assert.ok(!html.includes('https://www.linkedin.com/in/luan-salles-pinheiro-da-costa-440a59250/'));
+    assert.ok(html.includes('href="https://personal-trainer-amostra.vercel.app/"'));
+    assert.ok(!html.includes('href="https://alex-junior-personal.vercel.app/"'));
+    assert.ok(!html.includes('href="https://nova-cidade-zero.spc-luan.chatgpt.site"'));
+    assert.ok(!html.includes('href="https://cidade-sem-lei-jogo.spc-luan.chatgpt.site"'));
+    assert.ok(html.includes("Nova Cidade Zero"));
+    assert.ok(html.includes("Cidade Sem Lei"));
+    assert.equal(html.split(language === "pt-BR" ? "Acesso privado." : "Private access.").length - 1, 2);
     for (const [, path] of html.matchAll(/(?:src|href)="(\.[^"]+)"/g)) {
       const file = new URL(path.endsWith("/") ? path + "index.html" : path, url);
       assert.ok((await stat(file)).isFile(), path);
